@@ -12,6 +12,25 @@ We live inside a feedback loop. Technology and social media promised information
 
 **The method.** I build these as systems, not pictures, because the system is where value is actually decided. The blockchain is not my gallery; it is my material: permanence, proof, and custody are things I can shape with my hands.
 
+### The value question.
+
+| No. | Work | What it weighs | Cost |
+|---|---|---|---|
+| W-01 | [Reprogram](https://mylesdaughtry.com/home/#reprogram) · 2019 | The value of an inner life vs. the surface | `FEELING` |
+| W-02 | [Metadate/a](https://www.metadatea.com/) · 2024 | The value of our data and memory to us, not the platforms | `MEANING` |
+| W-03 | [ARTIFACTS](https://artifacts.proofhouse.fun/) · 2026 | The value of privacy vs. legibility: the sealed vs. the seen | `PRIVACY` |
+| W-04 | [Archive](https://archive.mylesdaughtry.com/) · 2026 | The value of a private record in a world that logs everything | `PRIVACY` |
+
+**Reprogram** asks what an inner life is worth against a world that rewards the surface. One color, Pantone 109 C, built only from pre-existing, repurposed materials.
+
+**Metadate/a** asks what our data is worth to us, not to the platforms that harvest it. It records the dates and moments that actually matter and makes that record permanent.
+
+**ARTIFACTS** asks what privacy is worth in a world built to be read. Each piece stays sealed and encrypted onchain, visible to its owner alone, while only the proof stays public.
+
+**Archive** asks what it costs to keep something yours in a space designed to be everyone's. 512 pieces held privately inside Tacit's pool: anyone can watch them grow, nobody can see who owns them.
+
+**Through-line.** All four works are about what a hyper-legible, hyper-accessible world costs us: feeling, meaning, privacy.
+
 ### Archive.
 
 Every idea and product, in order. The running ledger behind the practice.
